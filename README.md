@@ -21,6 +21,13 @@ I have experience working with Git and GitHub workflows, including feature branc
 
 ---
 
+## 🌐 Languages
+
+- **Ukrainian:** Native / Fluent
+- **English:** Pre-Intermediate (A2) — actively learning and practicing
+
+---
+
 ## 🚀 Featured Projects
 
 - **NoteHub** — Personal notes management application built with Next.js, React, and TypeScript.
